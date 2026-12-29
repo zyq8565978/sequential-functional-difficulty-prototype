@@ -1,0 +1,21 @@
+# Root-deny allowlist for the static site
+/*
+!/.gitignore
+!/.nojekyll
+!/index.html
+!/README.md
+!/LICENSE
+!/.github/
+!/.github/workflows/
+!/.github/workflows/deploy-pages.yml
+!/assets/
+/assets/*
+!/assets/styles.css
+!/assets/i18n.js
+!/assets/app.js
+!/assets/engine03.js
+!/assets/ft_privafa_inference.js
+!/assets/catboost_oblivious_inference.js
+!/assets/model_bundle_v1.json
+!/assets/golden_synthetic_vectors.json
+!/assets/offline_data.js
