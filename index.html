@@ -1,14 +1,14 @@
 <!doctype html>
-<html lang="zh-Hans">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
   <meta name="referrer" content="no-referrer">
   <meta name="color-scheme" content="light">
-  <meta name="theme-color" content="#075e59">
+  <meta name="theme-color" content="#faf8f4">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; connect-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
-  <title>功能困难风险顺序评估原型 · Sequential Functional-Difficulty Risk Assessment Prototype</title>
-  <meta name="description" content="评估结局为下一计划访视新报告的服药管理、理财或购物困难。 Outcome: newly reported difficulty with medication management, managing money, or shopping at the next scheduled assessment.">
+  <title>Sequential Functional-Difficulty Risk Assessment Prototype</title>
+  <meta name="description" content="Sequential conformal risk stratification for newly reported difficulty with medication management, managing money, or shopping at the next scheduled assessment.">
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="assets/styles.css">
   <script defer src="assets/i18n.js"></script>
@@ -19,9 +19,10 @@
 </head>
 <body>
   <div id="app">
-    <div class="startup" role="status">
-      正在校验本地模型，暂不可用于评估。<br>Checking local parameters. Assessment unavailable.
-      <noscript>请启用 JavaScript。 JavaScript is required.</noscript>
+    <div class="bootNotice" role="status">
+      <strong>Initializing Client-Side Inference Engine</strong>
+      <span>Verifying six-cohort mathematical parameter integrity in local browser memory…</span>
+      <noscript>JavaScript is required to run client-side risk calculations locally.</noscript>
     </div>
   </div>
 </body>
